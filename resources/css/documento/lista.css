@@ -1,0 +1,30 @@
+/* Catálogo Estilo Cards */
+.doc-list .doc-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.doc-list .doc-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Soporte para modo oscuro si no lo tienes configurado */
+@media (prefers-color-scheme: dark) {
+    .doc-list .doc-card {
+        background-color: #1f2937;
+        border-color: #374151;
+    }
+}
+
+/* Estilo para el hover de los botones con sombra suave */
+.doc-list button:active {
+    transform: scale(0.98);
+}
+
+/* Limitar el título a 2 líneas para que todas las cards midan lo mismo */
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;  
+    overflow: hidden;
+}
+
